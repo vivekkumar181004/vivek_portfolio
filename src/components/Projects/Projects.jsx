@@ -1,7 +1,9 @@
 import React, { useRef } from 'react';
 import Card from '../Card/Card';
 import "./Projects.css"
-import va from "../../assets/va.png"
+import bubble from "../../assets/bubble_game.png"
+import quiz from "../../assets/quiz_website.png"
+import vk_port from "../../assets/my_portfolio.png"
 
 import { useGSAP } from "@gsap/react";
 import gsap from "gsap";
@@ -54,27 +56,27 @@ const Projects = () => {
       <div className="slider">
         {/* Project 1 */}
         <div className="project-item">
-          <Card title="VIVEK KUMAR PORTFOLIO" image={va} />
+          <Card title="VIVEK KUMAR PORTFOLIO" image={vk_port} />
           <div className="project-links">
-            <a href="https://github.com/vivekkumar181004/education-app" target="_blank" rel="noopener noreferrer" className="btn-link">GitHub</a>
-            <a href="https://education-app.vercel.app" target="_blank" rel="noopener noreferrer" className="btn-link">Live</a>
+            <a href="https://github.com/vivekkumar181004/vivek_portfolio" target="_blank" rel="noopener noreferrer" className="btn-link">Code</a>
+            <a href="https://vivek-portfolio-pied-chi.vercel.app/" target="_blank" rel="noopener noreferrer" className="btn-link">Live</a>
           </div>
         </div>
 
         {/* Project 2 */}
         <div className="project-item">
-          <Card title="BUBBLE GAME" image={va} />
+          <Card title="BUBBLE GAME" image={bubble} />
           <div className="project-links">
-            <a href="https://github.com/vivekkumar181004/Bubble_Game" target="_blank" rel="noopener noreferrer" className="btn-link">GitHub</a>
+            <a href="https://github.com/vivekkumar181004/Bubble_Game" target="_blank" rel="noopener noreferrer" className="btn-link">Code</a>
             <a href="https://bubble-game-mocha-two.vercel.app/" target="_blank" rel="noopener noreferrer" className="btn-link">Live</a>
           </div>
         </div>
 
         {/* Project 3 */}
         <div className="project-item">
-          <Card title="QUIZ WEBSITE" image={va} />
+          <Card title="QUIZ WEBSITE" image={quiz} />
           <div className="project-links">
-            <a href="https://github.com/vivekkumar181004/QuizWebsite" target="_blank" rel="noopener noreferrer" className="btn-link">GitHub</a>
+            <a href="https://github.com/vivekkumar181004/QuizWebsite" target="_blank" rel="noopener noreferrer" className="btn-link">Code</a>
             <a href="https://quiz-website-five-blue.vercel.app/" target="_blank" rel="noopener noreferrer" className="btn-link">Live</a>
           </div>
         </div>
