@@ -1,0 +1,133 @@
+.footer {
+  width: 100%;
+  background: linear-gradient(135deg, #000000, #000101);
+  color: #fff;
+  padding: 20px 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  animation: fadeInFooter 1.5s ease-in-out;
+}
+
+.footer-container {
+  width: 90%;
+  max-width: 1200px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  text-align: center;
+}
+
+.footer-left {
+  flex: 1;
+  min-width: 200px;
+}
+
+.footer-logo {
+  font-size: 1.8rem;
+  font-weight: bold;
+  background: linear-gradient(90deg, #00c6ff, #0072ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: glowText 2s infinite alternate;
+}
+
+.footer-middle {
+  flex: 1;
+  min-width: 200px;
+}
+
+.footer-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  padding: 0;
+  margin: 10px 0;
+}
+
+.footer-links li a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.footer-links li a::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  background: #00c6ff;
+  left: 0;
+  bottom: -4px;
+  transition: width 0.3s ease;
+}
+
+.footer-links li a:hover::after {
+  width: 100%;
+}
+
+/* .footer-links li a:hover{
+  color: #00c6ff;
+} */
+
+.footer-right {
+  flex: 1;
+  min-width: 200px;
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  font-size: 1.5rem;
+
+}
+
+.footer-right a {
+  color: #fff;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.footer-right a:hover {
+  color: #00c6ff;
+  transform: translateY(-5px) scale(1.1);
+}
+
+/* Animations */
+@keyframes fadeInFooter {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes glowText {
+  from {
+    text-shadow: 0 0 5px #00c6ff, 0 0 10px #0072ff;
+  }
+  to {
+    text-shadow: 0 0 15px #00c6ff, 0 0 25px #0072ff;
+  }
+}
+
+/* Responsiveness */
+@media (max-width: 768px) {
+  .footer-container {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .footer-links {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .footer-right {
+    gap: 20px;
+  }
+}
