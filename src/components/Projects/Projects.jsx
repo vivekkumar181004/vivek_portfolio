@@ -1,6 +1,6 @@
 import React, { useRef } from 'react';
 import Card from '../Card/Card';
-import "./projects.css"
+import "./Projects.css"
 import va from "../../assets/va.png"
 
 import { useGSAP } from "@gsap/react";
