@@ -2,7 +2,7 @@ import React from 'react';
 import Nav from './components/Nav/Nav';
 import Home from './components/Home/Home';
 import About from './components/About/About';
-import Projects from './components/Porjects/Projects';
+import Projects from './components/Projects/Projects';
 import Contact from './components/Contact/Contact';
 import Footer from './components/Footer/Footer';
 
